@@ -1,0 +1,178 @@
+[
+  {
+    "key": "welcome",
+    "text": "Welcome to your secret palace. Take pictures with your eyes and become a Memory Detective. Pippa the fairy will help you."
+  },
+  {
+    "key": "hall-watch",
+    "text": "Look at the magic room. Remember every treasure. Tap a picture to hear its English word. When you are ready, press snap."
+  },
+  {
+    "key": "hall-question",
+    "text": "One little thing changed. Touch the treasure that is different."
+  },
+  {
+    "key": "hall-missing",
+    "text": "One treasure flew away. Where did it go? Touch its empty place."
+  },
+  {
+    "key": "atelier-look",
+    "text": "Take a photo of Poppy's portrait. Look at her crown, her jewel, and her little friend. Tap Poppy or her friend to hear an English word. Press snap when you are ready."
+  },
+  {
+    "key": "atelier-question",
+    "text": "Which portrait looks exactly like your photo? Look at every little detail."
+  },
+  {
+    "key": "gallery-look",
+    "text": "Remember where every treasure lives. Tap a picture to hear its English word. Press snap to hide the display."
+  },
+  {
+    "key": "gallery-question",
+    "text": "Put every treasure back where it belongs. Drag it home, or tap a treasure then tap a place."
+  },
+  {
+    "key": "moon-look",
+    "text": "Remember the treasures in the secret garden. Tap a picture to hear its English word. One will disappear. Press snap when you have the picture."
+  },
+  {
+    "key": "moon-question",
+    "text": "Move the moonbeam around the garden. Can you find the empty place you remember?"
+  },
+  {
+    "key": "memory-missing",
+    "text": "One treasure flew away. Where did it go? Touch its empty place."
+  },
+  {
+    "key": "correct",
+    "text": "Yes! You caught it! Your mind photo was perfect."
+  },
+  {
+    "key": "try-again",
+    "text": "Good try. Your memory is still growing. Let your eyes take another look."
+  },
+  {
+    "key": "room-restored",
+    "text": "You restored the magic! The palace is sparkling because of you."
+  },
+  {
+    "key": "secret-unlocked",
+    "text": "You did it! A secret rainbow door has appeared. Your memory made the whole palace shine."
+  },
+  {
+    "key": "secret-welcome",
+    "text": "Welcome to the secret Rainbow Room. You remembered a whole world. You are the Royal Memory Detective."
+  },
+  {
+    "key": "hint-hall",
+    "text": "Look for the gentle golden sparkle. Something is different there."
+  },
+  {
+    "key": "hint-missing",
+    "text": "The golden sparkle shows the empty place."
+  },
+  {
+    "key": "hint-atelier",
+    "text": "Look at the crown, the jewel, and the little animal friend."
+  },
+  {
+    "key": "hint-gallery",
+    "text": "The golden spaces still remember what belongs there."
+  },
+  {
+    "key": "hint-moon",
+    "text": "Move your moonbeam slowly. The empty place is waiting for you."
+  },
+  {
+    "key": "memory-saved",
+    "text": "A sparkling new photo is in your Memory Album."
+  },
+  {
+    "key": "hall-photo",
+    "text": "The Great Hall is dancing again."
+  },
+  {
+    "key": "atelier-photo",
+    "text": "The royal atelier is full of twirling ribbons."
+  },
+  {
+    "key": "gallery-photo",
+    "text": "The treasure gallery is singing again."
+  },
+  {
+    "key": "moon-photo",
+    "text": "The moon garden is blooming with starlight."
+  },
+  {
+    "key": "album",
+    "text": "Your keepsake storybook. Tap an unlocked picture to open a little English story."
+  },
+  {
+    "key": "secret",
+    "text": "The Rainbow Room. The palace's best kept secret."
+  },
+  {
+    "key": "object-crown",
+    "text": "Yes! It was the diamond crown."
+  },
+  {
+    "key": "object-rose",
+    "text": "Yes! It was the pink rose."
+  },
+  {
+    "key": "object-shoe",
+    "text": "Yes! It was the glass slipper."
+  },
+  {
+    "key": "object-key",
+    "text": "Yes! It was the golden key."
+  },
+  {
+    "key": "object-bow",
+    "text": "Yes! It was the rainbow bow."
+  },
+  {
+    "key": "object-hat",
+    "text": "Yes! It was the purple party hat."
+  },
+  {
+    "key": "object-teacup",
+    "text": "Yes! It was the royal teacup."
+  },
+  {
+    "key": "object-clock",
+    "text": "Yes! It was the tiny golden clock."
+  },
+  {
+    "key": "object-music",
+    "text": "Yes! It was the magic music box."
+  },
+  {
+    "key": "object-perfume",
+    "text": "Yes! It was the sparkly perfume."
+  },
+  {
+    "key": "object-star",
+    "text": "Yes! It was the wishing star."
+  },
+  {
+    "key": "object-gift",
+    "text": "Yes! It was the little present."
+  },
+  {
+    "key": "object-swan",
+    "text": "Yes! It was the pearl swan."
+  },
+  {
+    "key": "object-apple",
+    "text": "Yes! It was the ruby apple."
+  },
+  {
+    "key": "object-shell",
+    "text": "Yes! It was the pearly shell."
+  },
+  {
+    "key": "object-diamond",
+    "text": "Yes! It was the pink diamond."
+  }
+]

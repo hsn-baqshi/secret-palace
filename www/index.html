@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#ad87d9">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="Join the Memory Detective in a moving storybook palace with magical photographic-memory adventures for children.">
+  <title>Princess Poppy's Secret Palace</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-room="exterior">
+  <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-star" viewBox="0 0 40 40"><path d="M20 2 25 14l13 2-9 9 2 13-11-6-11 6 2-13-9-9 13-2z" fill="currentColor"/></symbol>
+      <symbol id="i-crown" viewBox="0 0 76 52"><path d="m6 8 16 15L38 4l16 19L70 8l-4 30H10z" fill="currentColor"/><path d="M10 41h55l3 7H7z" fill="currentColor"/><circle cx="38" cy="30" r="4" fill="#fff5da"/><circle cx="19" cy="29" r="3" fill="#fff5da"/><circle cx="57" cy="29" r="3" fill="#fff5da"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 42S4 28 4 16A9 9 0 0 1 21 10a11 11 0 0 1 6 3 11 11 0 0 1 6-3 9 9 0 0 1 11 6c0 12-20 26-20 26z" fill="currentColor"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 80 58"><path d="m22 13 7-9h22l7 9h8c7 0 11 4 11 11v23c0 6-4 10-10 10H13C6 57 3 53 3 47V24c0-7 4-11 11-11z" fill="currentColor"/><circle cx="40" cy="34" r="16" fill="#fff7e8"/><circle cx="40" cy="34" r="11" fill="#ae89c7"/><circle cx="40" cy="34" r="6" fill="#73548e"/><path d="M40 35c-8-7-1-9 0-5 1-4 8-2 0 5" fill="#ffdc91"/><circle cx="66" cy="23" r="3" fill="#fff7e8"/></symbol>
+      <symbol id="i-book" viewBox="0 0 64 54"><path d="M4 6c10-3 20-2 28 5v38C23 42 13 41 4 44zm56 0c-10-3-20-2-28 5v38c9-7 19-8 28-5z" fill="currentColor"/><path d="M32 12v36" stroke="#fff1ce" stroke-width="3"/></symbol>
+      <symbol id="i-home" viewBox="0 0 48 48"><path d="M24 5 4 23h7v19h10V30h6v12h10V23h7z" fill="currentColor"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 48 48"><path d="M8 18h8l11-9v30l-11-9H8z" fill="currentColor"/><path d="M33 17a11 11 0 0 1 0 14M38 11a19 19 0 0 1 0 26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 48 48"><path d="M8 18h8l11-9v30l-11-9H8z" fill="currentColor"/><path d="m32 18 12 12m0-12L32 30" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+      <symbol id="i-bow" viewBox="0 0 70 48"><path d="M29 20C12 0 1 5 4 23s15 24 25 3m12-6c17-20 28-15 25-3s-15 24-25 3" fill="currentColor"/><rect x="28" y="17" width="14" height="18" rx="6" fill="currentColor"/><circle cx="35" cy="25" r="4" fill="#fff0c9"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 48 48"><path d="M33 5A20 20 0 1 0 43 35 15 15 0 1 1 33 5" fill="currentColor"/></symbol>
+      <symbol id="i-magic" viewBox="0 0 70 70"><path d="m13 47 33-33 6 6-33 33-10 4z" fill="currentColor"/><path d="m44 7 2 6 6 2-6 2-2 6-2-6-6-2 6-2zM10 9l2 6 6 2-6 2-2 6-2-6-6-2 6-2zm49 38 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#ffe487"/></symbol>
+      <symbol id="i-door" viewBox="0 0 64 84"><path d="M8 82V31C8 13 18 2 32 2s24 11 24 29v51z" fill="currentColor"/><path d="M18 82V32c0-12 6-20 14-20s14 8 14 20v50z" fill="#fff2d0"/><circle cx="40" cy="45" r="3" fill="currentColor"/></symbol>
+      <symbol id="i-tick" viewBox="0 0 50 50"><path d="M8 25 20 38 43 10" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <div id="world" class="world" aria-hidden="true">
+    <div class="world-art"></div>
+    <div class="world-color"></div>
+    <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+    <div class="window-glint"></div>
+    <div id="world-twinkles" class="world-twinkles"></div>
+    <div id="world-petals" class="world-petals"></div>
+    <div class="magic-river"></div>
+    <div class="room-restored"><span></span><span></span><span></span></div>
+    <div class="palace-inhabitants">
+      <img class="living-friend living-unicorn" src="assets/friend-unicorn.png" alt="">
+      <img class="living-friend living-cat" src="assets/animal-cat.png" alt="">
+      <img class="living-friend living-swan" src="assets/swan.png" alt="">
+      <div class="wonder-ballet"><img src="assets/music.png" alt=""><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div id="effects-layer" class="effects-layer" aria-hidden="true"></div>
+  <div id="camera-flash" class="camera-flash" aria-hidden="true"></div>
+  <div id="travel" class="travel" aria-hidden="true"><div class="travel-door"></div><div class="travel-glow"></div></div>
+
+  <button id="fairy-guide" class="fairy-guide" type="button" aria-label="Ask Pippa the fairy for a hint">
+    <span class="fairy-orbit"></span><img src="assets/fairy-camera-guide.png" alt="" draggable="false"><span class="fairy-whisper">Pippa</span>
+  </button>
+  <button id="fairy-speech" class="fairy-speech" type="button" hidden></button>
+
+  <header class="game-topbar">
+    <button id="home-button" class="round-button" type="button" aria-label="Return to the palace" hidden><svg viewBox="0 0 48 48"><use href="#i-home"></use></svg></button>
+    <div class="collection-pill"><svg viewBox="0 0 40 40"><use href="#i-star"></use></svg><strong id="stars-count">0</strong><span>stars</span></div>
+    <div class="collection-pill"><svg viewBox="0 0 80 54"><use href="#i-book"></use></svg><strong id="album-count">0/12</strong><span>memories</span></div>
+    <button id="sound-button" class="round-button" type="button" aria-label="Sound on"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg></button>
+  </header>
+
+  <main>
+    <section id="home-screen" class="screen home-screen">
+      <div class="home-hero">
+        <span class="eyebrow">Princess Poppy's</span>
+        <h1>Secret Palace</h1>
+        <p>The palace is changing.<br><strong>Only a Memory Detective will remember.</strong></p>
+      </div>
+      <button id="adventure-button" class="adventure-button" type="button">
+        <span class="camera-seal"><svg viewBox="0 0 80 58"><use href="#i-camera"></use></svg></span>
+        <span><strong id="adventure-title">Open the magic doors</strong><small id="adventure-subtitle">Four magical rooms are waiting!</small></span>
+        <span class="button-arrow">›</span>
+      </button>
+      <nav id="room-path" class="room-path" aria-label="Palace rooms"></nav>
+      <div class="home-foot">
+        <button id="album-button" class="album-button" type="button"><svg viewBox="0 0 64 54"><use href="#i-book"></use></svg><span>My Memory Album</span><small id="album-progress">0 photos</small></button>
+        <span class="living-note"><i></i> A living palace adventure</span>
+      </div>
+    </section>
+
+    <section id="levels-screen" class="screen levels-screen" hidden>
+      <div class="map-board">
+        <span class="eyebrow">The Secret Palace</span>
+        <h2 id="level-room-title">Hall of Wonders</h2>
+        <p id="level-room-subtitle">Catch the fairy's magical change.</p>
+        <div id="level-map" class="level-map"></div>
+        <p class="map-note"><svg viewBox="0 0 70 70"><use href="#i-magic"></use></svg> Every photo grows a little more magical.</p>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen game-screen" hidden>
+      <div class="game-heading">
+        <span id="room-prefix">Palace memory · Level 1</span>
+        <h2 id="activity-title">Hall of Wonders</h2>
+        <div id="round-dots" class="round-dots" aria-label="0 of 4 memories solved"></div>
+      </div>
+      <div id="instruction" class="instruction" role="status" aria-live="polite"></div>
+      <div id="game-stage" class="game-stage"></div>
+      <button id="word-magic" class="word-magic" type="button" hidden aria-label="Hear this English word again">
+        <span class="word-sound"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg></span>
+        <img id="word-image" alt="">
+        <span class="word-copy"><strong id="word-name">crown</strong><small id="word-phrase">a royal crown</small><em>Tap to listen again</em></span>
+      </button>
+      <div id="snap-row" class="snap-row">
+        <button id="snap-button" class="snap-button" type="button"><svg viewBox="0 0 80 58"><use href="#i-camera"></use></svg><span><strong>SNAP!</strong><small>I've got the picture!</small></span></button>
+      </div>
+      <div id="target-card" class="target-card" hidden></div>
+      <button id="fairy-hint" class="fairy-hint" type="button"><svg viewBox="0 0 70 70"><use href="#i-magic"></use></svg>Fairy hint</button>
+    </section>
+
+    <section id="album-screen" class="screen album-screen" hidden>
+      <div class="album-board">
+        <span class="eyebrow">Magical moments you saved</span>
+        <h2>The Detective's Album</h2>
+        <p>Tap an unlocked picture for a little English story.</p>
+        <div id="album-grid" class="album-grid"></div>
+        <button id="album-back" class="small-button" type="button">Back to the palace</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="round-reward" class="round-reward" hidden>
+    <div id="reward-content" class="reward-content"></div>
+    <div id="reward-caption" class="reward-caption"></div>
+  </div>
+
+  <div id="room-celebration" class="room-celebration" hidden>
+    <div class="palace-version" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="doorway-magic"><div class="portal-halo"></div><div class="portal-door"><div class="portal-inside"></div><div class="portal-panel"></div></div></div>
+    <div class="celebration-ribbon">Room restored!</div>
+    <h2 id="celebration-title">The Hall is sparkling!</h2>
+    <p id="celebration-text">You have the eyes of a true Memory Detective.</p>
+    <div id="celebration-stars" class="celebration-stars"></div>
+    <div id="secret-unlock" class="secret-unlock" hidden><svg viewBox="0 0 64 84"><use href="#i-door"></use></svg><div><strong>A secret door opened!</strong><span>The Rainbow Room was hidden behind the palace.</span></div></div>
+    <div class="celebration-actions">
+      <button id="next-level-button" class="adventure-button" type="button"><span class="camera-seal"><svg viewBox="0 0 64 84"><use href="#i-door"></use></svg></span><span><strong id="next-button-title">Go deeper into the palace</strong><small id="next-button-subtitle">A new memory is waiting</small></span></button>
+      <button id="secret-button" class="secret-button" type="button" hidden>Enter the secret Rainbow Room</button>
+      <button id="celebration-home" class="small-button" type="button">Walk back to the palace</button>
+    </div>
+  </div>
+  <div id="story-viewer" class="story-viewer" hidden>
+    <section class="story-book" role="dialog" aria-modal="true" aria-labelledby="story-title">
+      <button id="story-close" class="round-button story-close" type="button" aria-label="Close the story">×</button>
+      <span class="eyebrow">Poppy’s little English story</span>
+      <h2 id="story-title">A palace story</h2>
+      <div id="story-actors" class="story-actors" aria-hidden="true"></div>
+      <p id="story-text" class="story-text"></p>
+      <div id="story-words" class="story-words" aria-label="Practise the story words"></div>
+      <button id="story-listen" class="adventure-button story-listen" type="button"><span class="camera-seal"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg></span><span><strong>Listen again</strong><small>Then try the little word buttons!</small></span></button>
+    </section>
+  </div>
+  <div id="announcer" class="visually-hidden" aria-live="polite"></div>
+  <script src="narration.json" type="application/json" id="narration-data"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+  <script>if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));</script>
+</body>
+</html>

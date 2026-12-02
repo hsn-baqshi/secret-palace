@@ -1,0 +1,18 @@
+{
+  "style": "lavish original hand-painted storybook gouache illustration for a premium preschool princess game, dreamy pastel rose pink lavender mint and champagne gold palette, delicate varied brushwork, rich luminous details, soft magical sparkles, enchanting children's picture-book quality, no text, no words, no letters, no signatures, no logos, no watermarks, nice clear silhouettes, completely empty central stage for interactive picture objects, no characters",
+  "size": "1024x1024",
+  "assets": [
+    {
+      "name": "atelier-studio",
+      "prompt": "An extraordinarily pretty princess dressing room and royal atelier, silk curtains in candy pink and lavender, a tall ornate golden oval mirror in the center, carved white vanity with pearl perfume bottles pushed to the far edges, giant rose-pink bow ribbons, framed fashion sketches on distant walls, soft sky through a tall window, warm chandelier, open glowing space in the center for character portraits, no princess characters, no lettering, edge to edge storybook interior"
+    },
+    {
+      "name": "treasure-gallery",
+      "prompt": "A magical princess treasure gallery inside a crystal palace, opal and aquamarine glass pillars, pearly display pedestals around the outer edges, large arched iridescent windows, floating golden stars and soft aurora, a large luminous rose-pink presentation shelf across the center for overlaid objects, gilded art nouveau detailing, rich enchanting storybook interior, no people, no text, no lettering, clear central area never blocked"
+    },
+    {
+      "name": "moon-garden",
+      "prompt": "An extraordinarily magical moonlit princess garden at midnight, huge friendly luminous pale gold full moon across a lavender sky, sweeping pastel stars, weeping willow branches covered in tiny silver lights, giant glowing flowers and pale date-pink rose bushes at the edges, a winding glittering path, distant pink castle silhouettes, soft mist low at the bottom, large clear open lawn in the middle for hidden treasure game, no people, no words, no text"
+    }
+  ]
+}

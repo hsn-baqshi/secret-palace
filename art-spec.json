@@ -1,0 +1,18 @@
+{
+  "style": "lavish original hand-painted storybook gouache illustration for a premium preschool princess game, dreamy pastel rose pink lavender mint and champagne gold palette, delicate varied brushwork, rich luminous details, soft magical sparkles, enchanting children's picture-book quality, no text, no words, no letters, no signatures, no logos, no watermarks, nice clear silhouettes",
+  "size": "1024x1024",
+  "assets": [
+    {
+      "name": "palace-hall-wide",
+      "prompt": "A magnificent magical princess memory palace interior, grand warm ivory ballroom with tall lavender arched windows showing a pastel rainbow sky, champagne-gold filigree, blush pink velvet curtains with pearl tiebacks, pale polished floor, glowing crystal chandelier high at the top, subtle empty decorative wall ledges and benches around the middle where picture objects will be overlaid, symmetrical composition, large uncluttered open dancing-floor area in the center, no characters, no furniture blocking the center, no text, wide-format-looking panoramic scene composed edge to edge"
+    },
+    {
+      "name": "palace-exterior-wide",
+      "prompt": "Breathtaking candy-pink and champagne-gold fairy-tale princess palace with many tall roofs and little secret towers, surrounded by an enormous magical rose garden with winding plum pathways and floating glowing golden photographs, a sparkling fountain shaped like a camera shutter, rainbow behind spires, fluffy cotton-candy clouds, storybook fantasy landscape ideal as a game title background, open magical garden space on the left for title UI, no people, no words, no text, wide-format-looking panoramic scene composed edge to edge"
+    },
+    {
+      "name": "fairy-camera-guide",
+      "prompt": "One adorable friendly royal fairy princess aged about eight years old, honey-blonde hair in a high swirly bun, tiny golden tiara, translucent mint-green butterfly wings, lavender pink layered petal dress, small pearl boots, holding a whimsical golden camera with heart-shaped shutter and dangling rainbow ribbon, excited warm inviting smile, whole character visible from tiara to shoes and wing tips, dynamic welcoming pose looking toward viewer, centered, solid very pale mint studio background, no cut off edges, no other characters, no text"
+    }
+  ]
+}

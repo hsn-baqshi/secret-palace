@@ -1,0 +1,21 @@
+{
+  "name": "secret-palace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Princess Poppy's Secret Palace: a living photographic-memory adventure for children.",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "playwright test",
+    "build:sw": "node tools/build-sw.js",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}

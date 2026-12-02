@@ -1,0 +1,26 @@
+{
+  "style": "original hand-painted storybook gouache illustration, premium children's princess memory game assets, tender pastel colors with rich detail, soft golden rim light, subtle sparkly highlights, polished toy-like painted shapes, straight-on three-quarter view, each object completely inside its own cell with generous empty margin, perfectly even grid, simple solid very pale mint background, no cast shadow touching grid cell edge, no words, no letters, no logos, no watermarks, no border, no frame, no checkerboard, no transparent grid",
+  "size": "1024x1024",
+  "assets": [
+    {
+      "name": "treasures-royal",
+      "prompt": "A 2 by 2 sheet of exactly four magical princess treasures, each centered in its own equal quadrant. Top left: an elegant open golden royal tiara with three pink diamond jewels and tiny pearls. Top right: one romantic pink garden rose with stem and two green leaves. Bottom left: one delicate pale blue crystal glass slipper with high heel and sparkling heart buckle. Bottom right: one antique golden skeleton key with heart-shaped bow and tiny diamond. Each item separate, never overlapping, on uniform solid pale mint."
+    },
+    {
+      "name": "treasures-accessories",
+      "prompt": "A 2 by 2 sheet of exactly four magical princess treasures, each centered in its own equal quadrant. Top left: one large silky lavender and pink double-loop ribbon bow with pearl center. Top right: one tall whimsical purple princess party hat with golden stars and a fluffy pink pompom. Bottom left: one dainty white porcelain royal teacup with saucer and gold floral decorations. Bottom right: one tiny round golden alarm clock with two bells, purple face, no numerals, just simple gold hands. Each separate on uniform solid pale mint."
+    },
+    {
+      "name": "treasures-keepsakes",
+      "prompt": "A 2 by 2 sheet of exactly four magical princess treasures, each centered in its own equal quadrant. Top left: one miniature open pink music box with gold trim and a tiny dancing ballerina inside. Top right: one faceted mint crystal perfume bottle with heart-shaped golden stopper. Bottom left: one golden five-pointed wishing-star wand with short handle and floating pink ribbons. Bottom right: one little rose-pink gift box with glittery gold ribbon and bow. Each separate on uniform solid pale mint."
+    },
+    {
+      "name": "treasures-garden",
+      "prompt": "A 2 by 2 sheet of exactly four magical princess treasures, each centered in its own equal quadrant. Top left: one graceful little white porcelain swan figurine with pearl necklace and golden beak. Top right: one ruby red enchanted apple with a green leaf and golden magical sparkles. Bottom left: one open lilac pearlescent scallop shell holding one luminous pearl. Bottom right: one large faceted pink diamond jewel with glittering highlights. Each separate on uniform solid pale mint."
+    },
+    {
+      "name": "princess-memory-portrait",
+      "prompt": "One singular original royal princess character portrait for a preschool memory game, in a large oval-centered composition. Princess Poppy, age eight, warm softly smiling friendly face, honey blonde wavy hair in a high half-up style, a small diamond golden crown with exactly one pink heart jewel, wearing an exquisite rose pink ball gown with layered petal sleeves and one tiny lavender heart brooch at her chest. Head shoulders and upper dress visible, facing viewer, elegantly painted gouache portrait, centered, no other people, no animals, no words or frame, solid very pale mint background"
+    }
+  ]
+}

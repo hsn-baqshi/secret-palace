@@ -1,0 +1,11 @@
+{
+  "appId": "com.hsn.secretpalace",
+  "appName": "secret-palace",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
